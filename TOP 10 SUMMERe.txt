@@ -1,0 +1,149 @@
+<html>
+<head>
+<title> (Top 10 Summer Destination in the World) </title>
+</head>
+<body BGCOLOR="BEIGE">
+<hr COLOR="#000000" SIZE="10" WIDTH="600" ALIGN="CENTER">
+<h1 ALIGN ="CENTER"><FONT COLOR =BLACK><B><U><MARQUEE BEHAVIOR=ALTERNATE>
+Top 10 Summer Destination in the World</MARQUEE></U></B></FONT></h1>
+<hr COLOR="#000000" SIZE="10" WIDTH="600" ALIGN="CENTER">
+<!-- 1 -->
+
+<!--===========Nav Bar=================-->
+<section class="nav-bar">
+    <div class="logo">Go Trip</div>
+    <ul class="menu">
+        <li><a href="#">home</a></li>
+        <li><a href="#">tours</a></li>
+        <li><a href="#">package</a></li>
+        <li><a href="#">blog</a></li>
+        <li><a href="#">about us</a></li>
+        <li><a href="#">contact us</a></li>
+    </ul>
+    </div>
+
+ <style>
+        img {
+            width: 250px;
+            height: 160px;
+            cursor: pointer;
+            border: 2px solid #333;
+            border-radius: 8px;
+        }
+        .place {
+            margin-bottom: 20px;
+        }
+        .explanation {
+            display: none;
+            width: 250px;
+            padding: 10px;
+            border: 1px solid #999;
+            border-radius: 5px;
+            background: #f2f2f2;
+            margin-top: 5px;
+        }
+    </style>
+
+ <script>
+        function toggleExplanation(id) {
+            var info = document.getElementById(id);
+            if (info.style.display === "none") {
+                info.style.display = "block";
+            } else {
+                info.style.display = "none";
+            }
+        }
+    </script>
+
+
+
+<div class="place">
+    <h3>1. Amalfi Coast</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/4e6cfb6/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2Fmain_image_cropped_445x280_zWEBjoE.jpg" onclick="toggleExplanation('Amalfi Coast')">
+    <div class="explanation" id="Amalfi Coast">
+       If gorgeous coastal views and sips of limoncello signify summer for you, head to the Amalfi Coast. Summers in this picturesque Italian destination feature hot temperatures (daytime highs often reach the 90s) and lively festivals. Take your pick among 13 seaside towns overlooking the Tyrrhenian Sea. You can indulge in fine dining and luxury resorts in Positano (Il San Pietro and Le Sirenuse are two top spots); take a boat tour to rugged grottos in Capri; or wander through lemon groves in Sorrento. Just note: Wherever you choose to stay, you can expect an endless stream of crowds and traffic at this time of year
+    </div>
+</div>
+
+<!-- 2 -->
+<div class="place">
+    <h3>2. Cyprus</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/76a4690/2147483647/resize/976x652%5E%3E/crop/976x652/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2FBridge_of_Lovers-Dmitri_Kalvan-Getty_UTyyXKM.jpg" onclick="toggleExplanation('Cyprus')">
+    <div class="explanation" id="Cyprus">
+       A Mediterranean island located about 40 miles south of Turkey, Cyprus experiences hot, dry summers (daytime temperatures climb into the 90s) and promises plenty of things to do and see. Summer is festival season, so travelers can immerse themselves in local culture at events like the Kataklysmos Festival in June and the Potato Festival in July. History buffs will love visiting the Tombs of the Kings and other ancient ruins at UNESCO-listed Kato Paphos Archaeological Park. Meanwhile, those looking to relax seaside will love the warm sand and turquoise water at Nissi Beach and Fig Tree Bay.
+    </div>
+</div>
+
+<!-- 3 -->
+<div class="place">
+    <h3>3. Glacier National Park</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/8a7d822/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2Fmain_getty_resized_445x280_b8LdAje.jpg" onclick="toggleExplanation('Glacier National Park')">
+    <div class="explanation" id="Glacier National Park">
+        Glacier National Park is open 365 days a year, but summertime brings out the best of this Montana gem. Temperatures rest comfortably in the 70s to mid-80s during the day, though they dip to the 40s at night. Spend your trip hiking through more than 700 miles of trails, camping in one of 13 campgrounds and taking in spectacular views along Going-to-the-Sun Road (the entire stretch of which normally opens by early July). Just keep in mind: This season also brings the most people. Consider starting your days before sunrise to ensure you get a parking spot at high-traffic locations like Avalanche Creek and Logan Pass. 
+    </div>
+</div>
+
+<!-- 4 -->
+<div class="place">
+    <h3>4. Bali</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/3870b80/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2F2023_Main-Sirintra_Pumsopa-Getty_DFeUQLW.jpg" onclick="toggleExplanation('Bali')">
+    <div class="explanation" id="Bali">
+      Summer is a great time to visit Bali because it falls within the Indonesian destination's dry season. Plus, daytime temperatures consistently stay in the 80s. This summertime climate is optimal for exploring the island's beautiful attractions, including its beaches and outdoor temples, without running the risk of getting heatstroke. Plan to visit Tegallalang Rice Terrace, Tirta Gangga water palace and other picture-perfect sites during your trip. Since popular areas will be crowded, you may want to consider booking a local guide who can help you make the most of your trip.
+    </div>
+</div>
+
+<!-- 5 -->
+<div class="place">
+    <h3>5. Bermuda</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/45aaa54/2147483647/resize/976x652%5E%3E/crop/976x652/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2Fby_Marc_Guitardbeach-people-water-sand.jpg" onclick="toggleExplanation('Bermuda')">
+    <div class="explanation" id="Bermuda">
+        If you're looking to chill out along some of the world's most beautiful shorelines during your summer vacation, choose Bermuda. Temperatures typically sit in the low 80s throughout the summer, so you can enjoy swimming in warmer Atlantic waters; you'll want to jump in to beat the season's dense humidity. Traveler-favorite beaches include Horseshoe Bay Beach (a beloved pink sand option), Elbow Beach (a quiet escape) and Warwick Long Bay Beach (a heavenly half-mile stretch). Unlike Caribbean islands, Bermuda is rarely directly hit by hurricanes at this time of year, thanks to its location and small size.
+    </div>
+</div>
+
+<!-- 6 -->
+<div class="place">
+    <h3>6. Paris </h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/1a5b873/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2FNew_Paris_pic_z3GdX0a.jpg" onclick="toggleExplanation('Paris')">
+    <div class="explanation" id="Paris">
+       Daytime temperatures in the 70s make summer one of the best times to wander around the City of Light. Dine alfresco at a cafe along the Champs-Élysées, watch lively locals move through the trendy Le Marais neighborhood or have a picnic at the Luxembourg Gardens or on the lawns in front of the Eiffel Tower. Paris' summer calendar is also packed with outdoor festivals guaranteed to enhance your joie de vivre. The only cons: bigger crowds and higher prices on hotel rooms. Plan to visit world-renowned attractions like the Louvre first thing in the morning or later in the evening to avoid hordes of tourists
+    </div>
+</div>
+
+<!-- 7 -->
+<div class="place">
+    <h3>7. Rio De Janeiro</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/60c3fc2/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2Fmain1_445x280_N3c09vD.jpg" onclick="toggleExplanation(' Rio De Janeiro')">
+    <div class="explanation" id=" Rio De Janeiro">
+         Though June, July and August are technically Rio's winter months, you can expect comfortable lows in the 60s. This means exploring Rio's many outdoor offerings will be an incredibly enjoyable pursuit. Sink your toes into famous sands, such as Ipanema and Copacabana beaches, explore one of the largest urban forests on the planet (Tijuca National Park) and hit up one of the New Seven Wonders of the World (Christ the Redeemer). You may also find better rates on hotels than during Rio's busy summer months (December to March). While you won't find Carnival-level revelry this time of year, visit in June to celebrate Brazilian culture during Festa Junina       
+    </div>
+</div>
+
+<!-- 8 -->
+<div class="place">
+    <h3>8. The Azores</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/c912929/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2Fgettyimages-1057569876_O5lyka3.jpg" onclick="toggleExplanation('The Azores')">
+    <div class="explanation" id="The Azores">
+        With mild temperatures year-round, there is really no bad time to visit the Azores, a Portuguese island chain in the Atlantic Ocean. These nine islands are replete with natural splendors, ranging from lava caves to calderas to lush forests. Summer brings some of the warmest temperatures – typically reaching the 70s – and driest weather, making it the perfect time to check out the islands' beaches and top dive sites. Plus, these months are filled with cultural events, like the Walk&Talk street art festival on the islands of São Miguel and Terceira and the Maré de Agosto music festival on Santa Maria
+    </div>
+</div>
+
+<!-- 9 -->
+<div class="place">
+    <h3>9.  Great Barrier Reef</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/2fe2dbc/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2Faquatic_life_main_445x280_RQs4BXN.jpg" onclick="toggleExplanation(' Great Barrier Reef')">
+    <div class="explanation" id=" Great Barrier Reef">
+     Looking for a once-in-a-lifetime summer vacation? Plan a trip down under to the world's largest coral reef. Australia's Great Barrier Reef offers some of the most scenic snorkeling and diving on the globe at hot spots like Osprey Reef and Heron Island. And, believe it or not, your tourism dollars can help protect this quickly declining natural wonder. However, you don't have to be a diver to fully enjoy this region. Sailing on the open ocean and kicking back on a Whitsunday Islands beach will no doubt satisfy relaxation seekers, while the Kuranda Scenic Railway is perfect for those looking to explore the mainland.
+     </div>
+</div>
+<!-- 10 -->
+<div class="place">
+    <h3>9.  Machu Picchu</h3>
+    <img src="https://travel.usnews.com/dims4/USNEWS/40e63be/2147483647/resize/445x280%5E%3E/crop/445x280/quality/85/format/webp/?url=https%3A%2F%2Ftravel.usnews.com%2Fimages%2FMachu_Picchu_Getty_Berenger_Zyla_QCP4OXO.jpg" onclick="toggleExplanation('Machu Picchu')">
+    <div class="explanation" id="Machu Picchu">
+     Summer features fewer rain showers than other seasons in the Peruvian mountains, plus daytime highs in the 60s and 70s. This pleasant weather means experienced hikers will have terrific conditions for trekking the Inca Trail. Non-hikers can still enjoy this iconic locale (with a guide), but keep in mind that admission tickets are limited and require reservations. Because of the incredible weather during this time of year, you should expect this UNESCO World Heritage Site and the nearby city of Cusco to be busier than usual
+     </div>
+</div>
+
+</body>
+</html>
